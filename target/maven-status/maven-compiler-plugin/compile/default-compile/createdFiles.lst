@@ -1,5 +1,0 @@
-com\example\microservice\Filter\RequestLoggingFilter.class
-com\example\microservice\controller\CryptoController.class
-com\example\microservice\controller\HealthController.class
-com\example\microservice\MicroserviceApplication.class
-com\example\microservice\MetricsService.class
